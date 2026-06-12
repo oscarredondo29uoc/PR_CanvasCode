@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Canvas & Code | Desing</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="assets/img/logo-pequeño.png">
+</head>
+<body>
+<header>
+    <nav class="navbar grid">
+        <div class="nav-logo">
+            <a href="index.html">
+                <img src="assets/img/logo-pequeño.png" alt="Logo Canvas and Code">
+            </a>
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="desing.html" class="active">Desing</a></li>
+            <li><a href="comunity.html">Community</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+        </ul>
+
+        <div class="div-nav-button">
+            <button class="nav-button" aria-label="Anar a perfil">
+                <img src="assets/img/nav-perfil.png" alt="Perfil de l'usuari">
+            </button>
+        </div>
+    </nav>
+</header>
+
+<main class="desing-section grid">
+    <div class="titol-seccio">
+        <h1>DESING</h1>
+    </div>
+    <div class="canvas-filter">
+        <button type="button" class="button-canvas">Glitch</button>
+        <button type="button" class="button-canvas actiu">Pixelate</button>
+        <button type="button" class="button-canvas">Noise</button>
+        <button type="button" class="button-canvas">Neon</button>
+    </div>
+    <div class="canvas-container">
+        <div class="canvas-frame">
+            <p>[ La teva obra d'art es generarà aquí ]</p>
+        </div>
+    </div>
+
+    <form class="reply-form contenidor-codi">
+        <div class="reply-toolbar">
+            <label for="language-select" style="font-weight: bold;">Llenguatge:</label>
+            <select id="language-select" name="language" class="desing-select">
+                <option value="css">CSS</option>
+                <option value="javascript">JavaScript</option>
+                <option value="python">Python</option>
+            </select>
+        </div>
+
+        <label for="code-input" class="sr-only">Escriu el teu codi</label>
+        <textarea id="code-input" class="reply-textarea font-codi" placeholder="Escriu la teva lògica generativa aquí..."></textarea>
+
+        <div class="reply-submit">
+            <button type="submit" class="button-submit">PUBLICA ↩</button>
+        </div>
+    </form>
+</main>
+
+<footer class="footer grid">
+    <div class="footer-logo">
+        <a href="index.html" aria-label="Tornar a l'inici">
+            <img src="assets/img/logo-footer.png" alt="Logotip de Canvas and Code">
+        </a>
+    </div>
+    <div class="footer-button">
+        <a href="https://twitter.com" target="_blank"  aria-label="Visitar el perfil de Twitter de Canvas and Code">
+            <img src="assets/img/footer-facebook.png" alt="">
+        </a>
+        <a href="https://instagram.com" target="_blank"  aria-label="Visitar el perfil d'Instagram de Canvas and Code">
+            <img src="assets/img/footer-instagram.png" alt="">
+        </a>
+        <a href="https://facebook.com" target="_blank"  aria-label="Visitar la pàgina de Facebook de Canvas and Code">
+            <img src="assets/img/footer-facebook.png" alt="">
+        </a>
+    </div>
+</footer>
+</body>
+</html>

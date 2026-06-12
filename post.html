@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <title>Canvas & Code | Post</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="assets/img/logo-pequeño.png">
+</head>
+<body>
+<header>
+  <nav class="navbar grid">
+    <div class="nav-logo">
+      <a href="index.html">
+        <img src="assets/img/logo-pequeño.png" alt="Logo Canvas and Code">
+      </a>
+    </div>
+
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="desing.html">Desing</a></li>
+      <li><a href="comunity.html" class="active">Community</a></li>
+      <li><a href="about-us.html">About Us</a></li>
+    </ul>
+
+    <div class="div-nav-button">
+      <button class="nav-button" aria-label="Anar a perfil">
+        <img src="assets/img/nav-perfil.png" alt="Perfil de l'usuari">
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main class="post-section grid">
+  <article class="post-wrapper">
+
+    <div class="post-header">
+      <img src="assets/img/nav-perfil.png" alt="Icona d'usuari">
+      <span>Error de memòria Stable Diffusion</span>
+    </div>
+
+    <div class="post-body">
+      <p>Hola! Estic muntant un script en Python per generar sèries d'imatges automàticament a partir d'un text inicial. El problema és que quan el bucle for passa de les 15 iteracions, la terminal em llança un error de "CUDA Out of Memory". Tinc una RTX 3080. Algú sap quina és la comanda exacta per buidar la VRAM de la gràfica correctament entre cada iteració sense tancar l'script?</p>
+    </div>
+
+    <div class="post-actions">
+      <button class="button-action">Respon</button>
+      <button class="button-action">No llegit</button>
+      <button class="button-action">Compartir</button>
+    </div>
+
+    <form class="reply-form">
+      <div class="reply-toolbar">
+        <button type="button" class="reply-tool-button" aria-label="Afegir enllaç">
+          <img src="assets/img/icon-link.png" alt="Enllaç">
+        </button>
+        <button type="button" class="reply-tool-button" aria-label="Afegir llista">
+          <img src="assets/img/icon-list.png" alt="Llista">
+        </button>
+        <button type="button" class="reply-tool-button" aria-label="Afegir imatge">
+          <img src="assets/img/icon-image.png" alt="Imatge">
+        </button>
+        <button type="button" class="reply-tool-button" aria-label="Cursiva">
+          <img src="assets/img/icon-italic.png" alt="Cursiva">
+        </button>
+        <button type="button" class="reply-tool-button" aria-label="Subratllat">
+          <img src="assets/img/icon-underline.png" alt="Subratllat">
+        </button>
+        <button type="button" class="reply-tool-button" aria-label="Translate">
+          <img src="assets/img/icon-translate.png" alt="Translate">
+        </button>
+      </div>
+
+      <p class="reply-label">Resposta: Error de memòria</p>
+
+      <textarea placeholder="Descrició..." class="reply-textarea" aria-label="Camp de resposta"></textarea>
+
+      <div class="reply-submit">
+        <button type="submit" class="button-submit">PUBLICA ↩</button>
+      </div>
+    </form>
+
+  </article>
+</main>
+
+<footer class="footer grid">
+  <div class="footer-logo">
+    <a href="index.html" aria-label="Tornar a l'inici">
+      <img src="assets/img/logo-footer.png" alt="Logotip de Canvas and Code">
+    </a>
+  </div>
+  <div class="footer-button">
+    <a href="https://twitter.com" target="_blank" ><img src="assets/img/footer-facebook.png" alt=""></a>
+    <a href="https://instagram.com" target="_blank" ><img src="assets/img/footer-instagram.png" alt=""></a>
+    <a href="https://facebook.com" target="_blank" ><img src="assets/img/footer-facebook.png" alt=""></a>
+  </div>
+</footer>
+</body>
+</html>
